@@ -1,0 +1,26 @@
+@import "tailwindcss";
+
+.bg-tactical-grid {
+  background-color: #0B1220;
+  background-image:
+    radial-gradient(
+      rgba(56, 189, 248, 0.09) 1px,
+      transparent 1px
+    ),
+    linear-gradient(
+      to right,
+      rgba(255, 255, 255, 0.015) 1px,
+      transparent 1px
+    ),
+    linear-gradient(
+      to bottom,
+      rgba(255, 255, 255, 0.015) 1px,
+      transparent 1px
+    );
+  background-size: 24px 24px, 120px 120px, 120px 120px;
+  
+  .leaflet-container {
+  z-index: 0;
+}
+
+}
